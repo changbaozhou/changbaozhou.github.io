@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Changbao Zhou's Home Page"
 title_separator          : "-"
 name                     : &name "Changbao Zhou"
-description              : &description "Ph.D., College of Computer Science and Technology,  Jilin University"
+description              : &description "Data Center, State Grid Henan Electric Power Co., Ltd. \\Ph.D. in Computer Architecture, Jilin University"
 url                      : "https://changbaozhou.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "changbaozhou.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Changbao Zhou"
   avatar           : "photo.jpg"
-  bio              : "Ph.D., College of Computer Science and Technology, Jilin University"
+  bio              : "Data Center, State Grid Henan Electric Power Co., Ltd. \\Ph.D. in Computer Architecture, Jilin University"
   location         : "Zhengzhou, Henan, China"
   employer         :
   #googlescholar    : "http://yourfullgooglescholarurl.com"
