@@ -7,8 +7,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am currently working at the Data Center of State Grid Henan Electric Power Co., Ltd.
-
 I received my M.S. and Ph.D. degrees in Computer Architecture from Jilin University in 2021 and 2026, respectively, under the supervision of Prof. Xiaohui Wei and Assoc. Prof. Hengshan Yue. From 2023 to 2024, I was a visiting Ph.D. student at the A*STAR Centre for Frontier AI Research (CFAR) in Singapore, where I worked with Prof. Joey Tianyi Zhou and Assoc. Prof. Ming Yan.
 
 My research interests include dependable artificial intelligence, efficient and reliable deep learning, AI system security, and Electricity–computing co-scheduling.
@@ -51,7 +49,7 @@ My research interests include dependable artificial intelligence, efficient and 
 
 ## Contact
 * Email: zhoucb21@mails.jlu.edu.cn
-* Address: No. 166, Huozhan Street, Zhengzhou, Henan, China
+* Address: Zhengzhou, Henan, China
 
   [1]:http://ccst.jlu.edu.cn/info/1192/9490.htm
   [2]:http://ccst.jlu.edu.cn/
